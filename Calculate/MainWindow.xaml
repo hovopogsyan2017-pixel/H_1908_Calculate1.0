@@ -1,0 +1,36 @@
+﻿<Window x:Class="Calculate.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Calculate"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="367*"/>
+            <ColumnDefinition Width="128*"/>
+            <ColumnDefinition Width="305*"/>
+        </Grid.ColumnDefinitions>
+        <Label Content="=" HorizontalAlignment="Left" Margin="93,217,0,0" VerticalAlignment="Top" Height="22" HorizontalContentAlignment="Center"  Width="20" Grid.Column="2"/>
+        <ComboBox Name="operatorComboBox" HorizontalAlignment="Left" Margin="295,212,0,0" VerticalAlignment="Top" Width="128" Height="32" SelectionChanged="operatorComboBox_SelectionChanged" Grid.ColumnSpan="2">
+            <ComboBoxItem Content="+" IsSelected="True"/>
+            <ComboBoxItem Content="-"/>
+            <ComboBoxItem Content="*"/>
+            <ComboBoxItem Content="/"/>
+        </ComboBox>
+
+        <TextBox Name="num1" HorizontalAlignment="Left" Margin="167,174,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" Height="32"/>
+        <TextBox Name="den1" HorizontalAlignment="Left" Margin="167,252,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" Height="32"/>
+        <TextBox Name="num2" HorizontalAlignment="Left" Margin="72,174,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" Height="32" Grid.ColumnSpan="2" Grid.Column="1"/>
+        <TextBox Name="den2" HorizontalAlignment="Left" Margin="72,252,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" Height="32" Grid.ColumnSpan="2" Grid.Column="1"/>
+        <Button Name="btnClear" Content="Clear" HorizontalAlignment="Left" Margin="167,346,0,0" VerticalAlignment="Top" Height="40" Width="120" Click="Button_Click_1"/>
+        <Button Name="btnCalculate" Content="Calculate" HorizontalAlignment="Left" Margin="72,346,0,0" VerticalAlignment="Top" Width="120" Height="40" Click="Button_Click_2" Grid.ColumnSpan="2" Grid.Column="1"/>
+        <Label Name="lblAnsNum" Content="AnsNum1" HorizontalAlignment="Left" Margin="186,177,0,0" VerticalAlignment="Top" Grid.Column="2"/>
+        <Label Name="lblAnsDen" Content="AnsDen1" HorizontalAlignment="Left" Margin="186,252,0,0" VerticalAlignment="Top" RenderTransformOrigin="-0.627,0.359" Grid.Column="2"/>
+        <Label Name="lblEntirePart" Content="EntirePart" HorizontalAlignment="Left" Margin="118,217,0,0" VerticalAlignment="Top" Grid.Column="2"/>
+        <Button Name="btnFullpart" Grid.Column="2" Content="FullPart" HorizontalAlignment="Left" Margin="128,346,0,0" VerticalAlignment="Top" Height="40" Width="116" Click="Button_Click"/>
+
+
+    </Grid>
+</Window>
